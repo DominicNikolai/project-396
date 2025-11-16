@@ -3,10 +3,8 @@ window.addEventListener('load', function () {
   const side = 5;
   let canv, ctx;
   let maxx, maxy;
-
   let grid;
   let nbx, nby;
-
   let animState;
   let plops;
   let queue;
