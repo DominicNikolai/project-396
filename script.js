@@ -5,14 +5,11 @@ window.addEventListener('load', function () {
   let maxx, maxy;
 
   let grid;
-  let nbx, nby; // grid size (in elements, not pixels)
+  let nbx, nby;
 
-  // for animation
   let animState;
   let plops;
   let queue;
-
-  // shortcuts for Math.…
 
   const mrandom = Math.random;
   const mfloor = Math.floor;
@@ -37,7 +34,7 @@ window.addEventListener('load', function () {
   const mPIS3 = Math.PI / 3;
 
   //-----------------------------------------------------------------------------
-  // miscellaneous functions
+
   //-----------------------------------------------------------------------------
 
   function alea(min, max) {
