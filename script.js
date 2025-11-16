@@ -1,10 +1,10 @@
 window.addEventListener('load', function () {
   const step = 6;
   const side = 5;
-  let canv, ctx; // canvas and context : global variables (I know :( )
-  let maxx, maxy; // canvas sizes (in pixels)
+  let canv, ctx;
+  let maxx, maxy;
 
-  let grid; // array of squares
+  let grid;
   let nbx, nby; // grid size (in elements, not pixels)
 
   // for animation
